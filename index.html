@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Реальна Україна Роблокс | Really Ukraine — правила та покарання</title>
+    
+    <!-- ⚠️ ВАЖЛИВО ДЛЯ GOOGLE: цей метатег потрібно замінити на той, що дасть Google Search Console -->
+    <meta name="google-site-verification" content="ваш_код_від_google_вставте_тут" />
+    
+    <!-- SEO-теги для пошуку в Google -->
+    <meta name="description" content="Актуальні правила та покарання сервера Really Ukraine (Реальна Україна) в Roblox. Дізнайся про ПДР, зелені зони, рейди, чити та інші механіки рольової гри.">
+    <meta name="keywords" content="Реальна Україна роблокс, Really Ukraine Roblox, правила RP Україна, рольова гра Україна Roblox, Really Ukraine правила, покарання Really Ukraine">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Really Ukraine Community">
+    <meta property="og:title" content="Реальна Україна Роблокс | Really Ukraine — правила сервера">
+    <meta property="og:description" content="Повний список правил та покарань для гравців Really Ukraine в Roblox.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sleepmancybr.github.io/chernihiv/">
+    <meta name="twitter:card" content="summary">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #0a1a2f 0%, #07121f 100%);
+            font-family: 'Segoe UI', 'Roboto', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+            color: #eef4ff;
+            padding: 2rem 1.5rem;
+        }
+
+        .forum-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: rgba(8, 20, 40, 0.65);
+            backdrop-filter: blur(2px);
+            border-radius: 2rem;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+            border: 1px solid #1e4b7a;
+        }
+
+        .forum-header {
+            background: #07203b;
+            border-bottom: 3px solid #1e88e5;
+            padding: 1.5rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .logo-area h1 {
+            font-size: 2rem;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #ffffff, #7bc5ff);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+
+        .logo-area .tag {
+            font-size: 0.85rem;
+            color: #7aaee0;
+            margin-top: 0.3rem;
+        }
+
+        .forum-categories {
+            padding: 2rem;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 600;
+            border-left: 5px solid #2c7fd4;
+            padding-left: 1rem;
+            margin-bottom: 1.8rem;
+            margin-top: 1rem;
+            color: #cbe4fe;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .topic-card {
+            background: #0a1a2fcc;
+            backdrop-filter: blur(4px);
+            border-radius: 1.5rem;
+            border: 1px solid #1f4970;
+            transition: all 0.2s ease;
+            overflow: hidden;
+            box-shadow: 0 6px 12px -8px rgba(0,0,0,0.4);
+            cursor: pointer;
+        }
+
+        .topic-card:hover {
+            border-color: #3c8fd9;
+            transform: translateY(-3px);
+            background: #0f2440dd;
+            box-shadow: 0 20px 25px -12px rgba(0, 50, 100, 0.5);
+        }
+
+        .card-header {
+            background: #0a1f38;
+            padding: 1rem 1.2rem;
+            border-bottom: 1px solid #1d4b72;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .card-header .emoji-badge {
+            font-size: 1.8rem;
+            filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));
+        }
+
+        .card-header h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #d3eaff;
+        }
+
+        .card-body {
+            padding: 1rem 1.2rem 1.2rem;
+            font-size: 0.95rem;
+            line-height: 1.45;
+            color: #cfdff5;
+            border-bottom: 1px solid #1a3b59;
+        }
+
+        .card-footer {
+            padding: 0.8rem 1.2rem;
+            font-size: 0.75rem;
+            color: #6b93bc;
+            display: flex;
+            justify-content: space-between;
+            background: #05172c50;
+            letter-spacing: 0.3px;
+        }
+
+        .rule-tag {
+            background: #0e3a5c;
+            padding: 0.2rem 0.7rem;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: #b9dcff;
+        }
+
+        .info-banner {
+            background: #071d32;
+            border-radius: 1rem;
+            margin: 0 2rem 2rem 2rem;
+            padding: 1rem 1.8rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid #255d8a;
+        }
+
+        .info-banner p {
+            font-weight: 500;
+        }
+
+        .btn-roblox {
+            background: #1e6ab3;
+            padding: 0.5rem 1.2rem;
+            border-radius: 2rem;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.2s;
+            border: 1px solid #4791db;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .btn-roblox:hover {
+            background: #2c7fd4;
+            box-shadow: 0 0 8px #2c7fd4;
+        }
+
+        .telegram-card {
+            background: linear-gradient(135deg, #0a2a48, #0a1a2f);
+            border: 2px solid #2c7fd4;
+            margin-top: 2rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .telegram-card:hover {
+            transform: translateY(-3px);
+            border-color: #5aa9e6;
+            box-shadow: 0 10px 25px -8px #1e88e5;
+        }
+        .telegram-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.8rem;
+            border-top: 1px solid #1a4060;
+            color: #6f95c0;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: #0a1f2f;
+            border-radius: 1.5rem;
+            max-width: 550px;
+            width: 90%;
+            border: 2px solid #2c7fd4;
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.5);
+            animation: modalFadeIn 0.2s ease;
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .modal-header {
+            background: #0a2a48;
+            padding: 1rem 1.5rem;
+            border-radius: 1.5rem 1.5rem 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1e6ab3;
+        }
+
+        .modal-header h2 {
+            font-size: 1.4rem;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            line-height: 1;
+            transition: 0.2s;
+        }
+
+        .modal-close:hover {
+            color: #ff8888;
+        }
+
+        .modal-body {
+            padding: 1.5rem;
+        }
+
+        .punishment-block {
+            background: #07182c;
+            border-left: 4px solid #e06c2e;
+            padding: 0.8rem 1rem;
+            border-radius: 1rem;
+            margin: 1rem 0;
+        }
+
+        .punishment-title {
+            font-weight: bold;
+            color: #ffaa66;
+            margin-bottom: 0.3rem;
+        }
+
+        .example-block {
+            background: #0f253f;
+            padding: 0.8rem 1rem;
+            border-radius: 1rem;
+            margin-top: 1rem;
+            font-style: italic;
+        }
+
+        @media (max-width: 700px) {
+            body { padding: 1rem; }
+            .topics-grid { grid-template-columns: 1fr; }
+            .forum-header { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<div class="forum-container">
+    <div class="forum-header">
+        <div class="logo-area">
+            <h1>📢 REALLY UKRAINE</h1>
+            <div class="tag">⚡ форум спільноти • правила та покарання • Реальна Україна RolePlay</div>
+        </div>
+    </div>
+
+    <div class="info-banner">
+        <p>🔷 <strong>Актуальна інформація для гравців</strong> — натисни на будь-яке правило, щоб побачити <strong>покарання</strong> та приклад порушення.</p>
+        <div class="btn-roblox" onclick="window.location.href='https://www.roblox.com/games/11016880873/Really-Ukraine-RolePlay'">🎮 Грати на сервері</div>
+    </div>
+
+    <div class="forum-categories">
+        <div class="section-title">📌 ГОЛОВНІ ТЕМИ ФОРУМУ</div>
+        <div class="topics-grid" id="rulesGrid"></div>
+
+        <a href="https://t.me/realna_ukrajina" target="_blank" class="telegram-link">
+            <div class="topic-card telegram-card">
+                <div class="card-header">
+                    <span class="emoji-badge">📢</span>
+                    <h3>🇺🇦 Офіційний Telegram-канал</h3>
+                </div>
+                <div class="card-body">
+                    <strong>https://t.me/realna_ukrajina</strong><br>
+                    Новини сервера, анонси подій, спілкування з адміністрацією та інші важливі оновлення.
+                </div>
+                <div class="card-footer">
+                    <span class="rule-tag">#telegram</span>
+                    <span>📲 підписатись →</span>
+                </div>
+            </div>
+        </a>
+    </div>
+    <footer>
+        <p>© 2025 REALLY UKRAINE — рольовий проєкт у Roblox. Дотримуйся духу гри та поваги до гравців. 💙💛</p>
+        <p style="margin-top: 0.5rem; font-size:0.7rem;">Офіційний довідник-форум Really Ukraine | Запит у Google: "Реальна Україна роблокс"</p>
+    </footer>
+</div>
+
+<div id="punishmentModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 id="modalTitle">⚠️ Порушення</h2>
+            <button class="modal-close" id="closeModalBtn">&times;</button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+    </div>
+</div>
+
+<script>
+    const rulesWithPunishment = [
+        { emoji: "🤝", title: "1. Повага / антибулінг", desc: "Заборонено будь-які образи, цькування, дискримінацію. Особистий простір — недоторканний.", tag: "#community", extra: "📢 обговорення", punishment: "Попередження → мут 60 хв → бан на 3 дні", example: "Образа гравця за національністю або зовнішністю → мут 30 хв." },
+        { emoji: "🚦", title: "2. ПДР (дорожні правила)", desc: "Обмеження швидкості, світлофори, смуги, зупинки на вимогу.", tag: "#транспорт", extra: "📖 довідник", punishment: "Штраф 500$ або арешт на 10 хв (за системне порушення)", example: "Перевищення швидкості в 2 рази + ігнорування поліції → арешт 15 хв." },
+        { emoji: "🌿", title: "3. Зелені зони (Green Zone)", desc: "Території без PvP: лікарні, поліція, стартові локації.", tag: "#безпека", extra: "🏳️ мирна зона", punishment: "Kick або бан на 1 день за вбивство в GreenZone", example: "Атака гравця біля респавну → бан 24 год." },
+        { emoji: "🚧", title: "4. КПП / блокпости", desc: "Зупинка на вимогу, огляд авто, перепустки. Спроба прорватись = NRP порушення.", tag: "#поліція", extra: "🛡️ військові зони", punishment: "Штраф 700$ або арешт до 20 хв", example: "Проїзд крізь блокпост на червоне світло без зупинки → штраф 1000$." },
+        { emoji: "🔫", title: "5. Зброя / ліцензія", desc: "Для вогнепальної зброї потрібна ліцензія. Носити дозволено тільки в кобурі/схованці.", tag: "#зброя", extra: "⚖️ ліцензування", punishment: "Вилучення зброї + штраф 1500$ або арешт", example: "Ходіння з автоматом без ліцензії → арешт 25 хв + конфіскація." },
+        { emoji: "⚔️", title: "6. Рейди", desc: "Рейд на базу угруповання — тільки з оголошенням за 5 хвилин.", tag: "#рейд", extra: "⏱️ таймінги", punishment: "Варн + заборона на рейди 3 дні", example: "Рейд без попередження → бан на 2 дні." },
+        { emoji: "💀", title: "7. Атака / DeathMatch", desc: "Безпричинне вбивство (RDM) або масове (DM) суворо заборонено.", tag: "#PvP", extra: "🚫 заборона DM", punishment: "Бан на 3-7 днів (залежить від тяжкості)", example: "Вбивство 3 випадкових гравців без причини → бан 5 днів." },
+        { emoji: "👕", title: "8. Зовнішній вигляд / скіни", desc: "Заборонені неадекватні скіни, провокаційні аватари.", tag: "#кастомізація", extra: "✅ перевірка", punishment: "Попередження → кік → бан", example: "Скін з оголеним тілом або політичним символом → бан до зміни скіна." },
+        { emoji: "🏃", title: "9. Уникнення покарання", desc: "Вихід під час арешту, перезаходження, щоб уникнути рп ситуації.", tag: "#правила", extra: "⛔ строго", punishment: "Бан на 7 днів або перманент", example: "Вихід під час наручників або обшуку → бан 14 днів." },
+        { emoji: "🎭", title: "10. Non-RP поведінка", desc: "Дії, що не відповідають реальному життю: ходіння крізь стіни, магічні дії, метагеймінг.", tag: "#RP", extra: "📜 пояснення", punishment: "Варн + арешт до 30 хв", example: "Ходіння крізь стіни або використання /me для магії → попередження, повтор - бан." },
+        { emoji: "👮", title: "11. NRP кафф (поліція)", desc: "Поліцейські повинні дотримуватись процедур. 'Кафф' тільки після чіткої підстави.", tag: "#поліція", extra: "⚖️ кодекс", punishment: "Усне попередження або зняття з фракції", example: "Кафф без причини або без /me → зняття з посади на тиждень." },
+        { emoji: "⚖️", title: "12. Суд", desc: "Проведення судових засідань у разі скарг. Адвокат, докази, вирок — все за рп протоколом.", tag: "#юстиція", extra: "🏛️ судова система", punishment: "Визнання невинуватим або адмінпокарання", example: "Відмова від явки в суд без поважної причини → штраф 2000$." },
+        { emoji: "🎙️", title: "13. Голосовий чат", desc: "Використання проксі/рації. Мат, крики, сторонні звуки заборонені.", tag: "#комунікація", extra: "🔊 правила", punishment: "Мут 30-120 хв", example: "Гучна музика в проксі або мат у рації → мут 60 хв." },
+        { emoji: "📢", title: "14. Спам / реклама", desc: "Флуд, капс, реклама інших серверів = mute/бан.", tag: "#модерація", extra: "🚫 бан", punishment: "Мут → бан назавжди при рекламі", example: "Реклама іншого сервера або посилань на сторонні ресурси → перманентний бан." },
+        { emoji: "🗣️", title: "15. Мітінг", desc: "Збори гравців без попередження можуть бути розігнані. Погоджуйте масові акції з адмінами.", tag: "#соціум", extra: "📢 демократія", punishment: "Розгін мітингу адміном + арешт організаторів", example: "Несанкціонований мітинг біля мерії → арешт 20 хв." },
+        { emoji: "🐇", title: "16. Bunnyhop (Bhop)", desc: "Стрибки для пришвидшення руху заборонені. Це дає нечесну перевагу.", tag: "#експлойт", extra: "🔨 покарання", punishment: "Попередження → кік → бан 3 дні", example: "Біг з постійними стрибками під час погоні → бан 24 год." },
+        { emoji: "💸", title: "17. Корупція", desc: "RP хабарництво дозволено в рамках закону, але без реальних грошей/донату.", tag: "#економіка", extra: "🕵️ детектив", punishment: "Штраф + зниження репутації", example: "Пропозиція хабаря поліцейському 5000$ → арешт 15 хв." },
+        { emoji: "🗺️", title: "18. Привласнення території", desc: "Захоплення вулиць, районів тільки через RP події. Не можна блокувати важливі об'єкти.", tag: "#банди", extra: "🏁 мапа", punishment: "Відкат території + штраф гангстерів", example: "Захоплення вулиці без адмін.схвалення → ануляція + штраф." },
+        { emoji: "🧙", title: "19. Чити / баги", desc: "Використання стороннього ПЗ, експлойтів, багів — перманентний бан.", tag: "#безпека", extra: "⚠️ нульова толерантність", punishment: "Перманентний бан (без права апеляції)", example: "Використання спідхак, wallhack або будь-яких читів → бан назавжди." },
+        { emoji: "🚪", title: "20. Вихід під час RP", desc: "Заборонено виходити з гри в процесі арешту, пограбування, бійки.", tag: "#етика", extra: "⌛ penalty", punishment: "Бан 5-14 днів", example: "Alt+F4 під час обшуку або пограбування → бан 7 днів." },
+        { emoji: "🧨", title: "21. Піротехніка", desc: "Феєрверки, петарди дозволені без шкоди гравцям.", tag: "#вибухи", extra: "🎆 обережно", punishment: "Конфіскація піротехніки + штраф", example: "Підрив гравця петардою або феєрверком → штраф 1000$." },
+        { emoji: "📑", title: "22. Процесуальні дії", desc: "Обшук, допит, затримання — з дотриманням /me та чіткої послідовності.", tag: "#поліція", extra: "📋 регламент", punishment: "Визнання доказів недійсними", example: "Обшук без ордера або /me → скарга приймається, докази анульовані." },
+        { emoji: "💰", title: "23. Пограбування", desc: "Дозволено тільки з якісним RP-відіграшем. Заборонено грабувати одного гравця частіше ніж раз на 30 хв.", tag: "#кримінал", extra: "🚨 обмеження", punishment: "Бан на 2 дні + повернення грошей", example: "Пограбування одного гравця двічі за 10 хв → бан." },
+        { emoji: "😤", title: "24. Провокування", desc: "Навмисне виведення з емоційної рівноваги, образи поза RP, тролінг.", tag: "#комунікація", extra: "🤬 заборона", punishment: "Мут 60 хв → бан", example: "Образи поза RP або тролінг у чаті → мут 2 год." },
+        { emoji: "⏲️", title: "25. Таймінг", desc: "Час відновлення після смерті (respawn timer), між рейдами, пограбуваннями.", tag: "#таймери", extra: "⌛ 5-10 хв", punishment: "Варн + обнулення таймеру", example: "Респавн через 2 хв замість 5 → попередження." },
+        { emoji: "🔗", title: "26. Викрадення", desc: "Дозволено тільки в рамках сюжету. Заручник має право на порятунок. Не можна тримати довше 20 хв.", tag: "#кримінал", extra: "🆘 правила", punishment: "Бан 1-3 дні", example: "Утримання заручника 40 хв без RP або без можливості порятунку → бан 3 дні." }
+    ];
+
+    function generateRulesGrid() {
+        const grid = document.getElementById('rulesGrid');
+        if (!grid) return;
+        grid.innerHTML = '';
+        rulesWithPunishment.forEach((rule, index) => {
+            const card = document.createElement('div');
+            card.className = 'topic-card';
+            card.setAttribute('data-rule-index', index);
+            card.innerHTML = `
+                <div class="card-header">
+                    <span class="emoji-badge">${rule.emoji}</span>
+                    <h3>${escapeHtml(rule.title)}</h3>
+                </div>
+                <div class="card-body">${escapeHtml(rule.desc)}</div>
+                <div class="card-footer">
+                    <span class="rule-tag">${escapeHtml(rule.tag)}</span>
+                    <span>${escapeHtml(rule.extra)}</span>
+                </div>
+            `;
+            card.addEventListener('click', (function(idx) {
+                return function() { showPunishmentModal(idx); };
+            })(index));
+            grid.appendChild(card);
+        });
+    }
+    
+    function escapeHtml(str) {
+        return str.replace(/[&<>]/g, function(m) {
+            if (m === '&') return '&amp;';
+            if (m === '<') return '&lt;';
+            if (m === '>') return '&gt;';
+            return m;
+        });
+    }
+    
+    function showPunishmentModal(ruleIndex) {
+        const rule = rulesWithPunishment[ruleIndex];
+        const modal = document.getElementById('punishmentModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalBody = document.getElementById('modalBody');
+        modalTitle.innerHTML = `${rule.emoji} ${escapeHtml(rule.title)}`;
+        modalBody.innerHTML = `
+            <p><strong>📖 Опис порушення:</strong><br>${escapeHtml(rule.desc)}</p>
+            <div class="punishment-block">
+                <div class="punishment-title">⚖️ ПОКАРАННЯ:</div>
+                ${escapeHtml(rule.punishment)}
+            </div>
+            <div class="example-block">
+                <strong>📌 Приклад порушення:</strong><br>
+                ${escapeHtml(rule.example)}
+            </div>
+            <p style="margin-top: 1rem; font-size: 0.8rem; color: #8aaccf;">🔹 Адміністрація сервера залишає за собою право змінювати покарання залежно від ситуації.</p>
+        `;
+        modal.style.display = 'flex';
+    }
+    
+    function closeModal() {
+        const modal = document.getElementById('punishmentModal');
+        modal.style.display = 'none';
+    }
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        generateRulesGrid();
+        const closeBtn = document.getElementById('closeModalBtn');
+        if (closeBtn) closeBtn.addEventListener('click', closeModal);
+        const modal = document.getElementById('punishmentModal');
+        if (modal) modal.addEventListener('click', function(e) { if (e.target === modal) closeModal(); });
+        document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeModal(); });
+    });
+</script>
+</body>
+</html>
